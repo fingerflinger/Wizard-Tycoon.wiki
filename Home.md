@@ -1,0 +1,48 @@
+### Basic Pitch
+- You are a budding magic user who is trying to find their way in the world.
+  - Start with powers or not?
+- Choose "hero" (class). Different starting abilities and knowledges
+  - Cultist
+  - Wizard (Academic)
+  - Sorcerer (Necromancer track)
+- Build tall or build wide
+  - Attain power by delving deeper into the secret knowledge or expand your influence
+  - Stronger but focused power
+  - More square-footage, thralls, acolytes
+- Base of operations
+  - Improve your base
+    - Equipment
+      - Kinds of rituals, experiments you can perform
+    - Size
+      - Number of minions you can house
+    - Location
+      - Foot traffic (accessibility to new recruits and new "recruits")
+      - Exposure to public
+        - Isolated, less likely to be discovered by authorities
+    - Base Ideas
+      - Bookstore
+      - Abandoned Amusement Park
+      - Bowling Alley
+      - Record Store
+      - City Hall
+- Tycoon-elements
+  - Petitioners
+    - Fulfill requests for cash
+  - Have minions steal raw materials and/or valuables
+  - Base and minions require upkeep
+- Exposure 
+  - Village Uprising
+  - Sloppiness will expose you to public scrutiny
+  - Police intervention
+  - Cover-up
+    - Use your powers/knowledge to put a spell over the public and you can operate more brazenly
+  - FBI investigation 
+- Key battles
+  - As you reach ever greater heights, you threaten those above you
+    - The old gods
+    - Rivals
+    - Your own patron deity
+    - Mundane Military / CIA
+- Research track
+  - Perform research and experiments to uncover new rituals/powers/spells/artifacts/books, etc
+  - How much to expose to the player?
